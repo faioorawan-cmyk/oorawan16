@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตัวอย่างผลงาน | My Portfolio</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@100..700&family=Outfit:wght@100..900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            margin: 0;
+            font-family: 'Anuphan', sans-serif;
+        }
+
+        .portfolio-header {
+            padding: 120px 0 40px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(10, 10, 10, 1) 0%, rgba(20, 20, 20, 1) 100%);
+        }
+
+        .main-section-header {
+            padding: 100px 0 20px;
+            text-align: center;
+            background: #050505;
+        }
+
+        .section-separator {
+            padding: 60px 0 30px;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            margin-top: 40px;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            padding: 40px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .phone-grid {
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        /* Web Style Card */
+        .project-card {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            position: relative;
+            backdrop-filter: blur(10px);
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            border-color: #ef4444;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .project-image {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            background: #111;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transition: transform 0.6s ease;
+        }
+
+        /* Phone Style Card */
+        .phone-card {
+            width: 100%;
+            aspect-ratio: 9 / 18.5;
+            background: #111;
+            border: 8px solid #1f1f1f;
+            border-radius: 35px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+            transition: all 0.5s ease;
+        }
+
+        .phone-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: #ef4444;
+        }
+
+        .phone-card::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 50%;
+            transform: translateX(-50%);
+            width: 40%; height: 18px;
+            background: #1f1f1f;
+            border-bottom-left-radius: 12px;
+            border-bottom-right-radius: 12px;
+            z-index: 10;
+        }
+
+        .phone-card .project-image {
+            height: 100%;
+            padding: 0;
+        }
+
+        .phone-card .project-image img {
+            object-fit: cover;
+        }
+
+        /* Document Style Card (Word File) */
+        .doc-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .doc-card:hover {
+            background: rgba(43, 87, 154, 0.1); /* Word Blue */
+            border-color: #2b579a;
+            transform: translateX(5px);
+        }
+
+        .doc-icon {
+            font-size: 2.5rem;
+            color: #2b579a; /* Word Blue */
+        }
+
+        .doc-info {
+            flex-grow: 1;
+        }
+
+        .doc-name {
+            font-weight: 600;
+            color: #fff;
+            font-size: 0.95rem;
+            margin-bottom: 4px;
+        }
+
+        .doc-meta {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        .doc-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .project-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+            z-index: 5;
+        }
+
+        .project-card:hover .project-overlay,
+        .phone-card:hover .project-overlay {
+            opacity: 1;
+        }
+
+        .project-info { padding: 20px; }
+        .project-title { font-size: 1.1rem; font-weight: 700; color: #fff; margin-bottom: 8px; }
+        .project-desc { color: rgba(255, 255, 255, 0.6); font-size: 0.8rem; line-height: 1.5; margin-bottom: 12px; }
+        .project-tags { display: flex; gap: 6px; flex-wrap: wrap; }
+        .tag { background: rgba(239, 68, 68, 0.1); color: #ef4444; padding: 3px 10px; border-radius: 50px; font-size: 0.65rem; font-weight: 600; }
+
+        .back-home {
+            position: fixed;
+            top: 30px; left: 30px; z-index: 1000;
+            background: rgba(239, 68, 68, 0.9);
+            color: white; width: 45px; height: 45px;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            text-decoration: none; transition: all 0.3s ease;
+        }
+
+        .back-home:hover { background: #fff; color: #ef4444; transform: scale(1.1); }
+        .highlight { color: #ef4444; }
+        .section-label { color: #ef4444; letter-spacing: 2px; font-weight: 700; text-transform: uppercase; }
+        .section-title { font-size: 2.5rem; margin: 10px 0; font-family: 'Outfit', sans-serif; }
+    </style>
+</head>
+
+<body>
+    <a href="index.html" class="back-home"><i class="fas fa-arrow-left"></i></a>
+
+    <!-- Initial Sections -->
+    <header class="portfolio-header">
+        <div class="container">
+            <p class="section-label">WEB DEVELOPMENT</p>
+            <h1 class="section-title">ตัวอย่าง <span class="highlight">ผลงานเว็บไซต์</span></h1>
+        </div>
+    </header>
+    <div class="portfolio-grid" id="webGrid"></div>
+
+    <div class="section-separator">
+        <div class="container">
+            <p class="section-label">MOBILE APPLICATIONS</p>
+            <h1 class="section-title">ส่วนของ <span class="highlight">แอปพลิเคชัน</span></h1>
+        </div>
+    </div>
+    <div class="portfolio-grid phone-grid" id="appGrid"></div>
+
+   
+
+   
+    <div class="doc-grid" id="backendGrid"></div>
+
+    <footer style="padding: 50px 0; text-align: center; background: #000; border-top: 1px solid rgba(255,255,255,0.05);">
+        <p style="color: rgba(255,255,255,0.4);">&copy; 2024 MY PORTFOLIO. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const webGrid = document.getElementById('webGrid');
+        const appGrid = document.getElementById('appGrid');
+        const mobileFrontendGrid = document.getElementById('mobileFrontendGrid');
+        const backendGrid = document.getElementById('backendGrid');
+        
+        const initialProjects = [
+            { title: "Web Project 2", img: "img/2.png", desc: "เว็บไซต์ระบบจัดการข้อมูล", tags: ["HTML", "CSS"] },
+            { title: "Web Project 3", img: "img/3.png", desc: "หน้าแลนดิ้งเพจสินค้า", tags: ["JS", "Vite"] },
+            { title: "Web Project 4", img: "img/4.png", desc: "ระบบจองบริการออนไลน์", tags: ["PHP", "MySQL"] },
+            { title: "Web Project 5", img: "img/5.png", desc: "พอร์ตโฟลิโอส่วนตัว", tags: ["React", "Tailwind"] },
+            { title: "Web Project 6", img: "img/6.png", desc: "หน้าเว็บแสดงผลข้อมูล", tags: ["Java", "CSS"] },
+            { title: "Web Project 7", img: "img/7.png", desc: "เว็บไซต์ข่าวสาร", tags: ["Next.js", "TS"] },
+            { title: "Web Project 8", img: "img/8.png", desc: "ระบบตารางเรียน", tags: ["HTML", "Bootstrap"] },
+            { title: "Web Project 9", img: "img/9.png", desc: "หน้าเว็บคอร์สเรียน", tags: ["JS"] },
+            { title: "Web Project 10", img: "img/10.png", desc: "เว็บไซต์เข้าสู่ระบบ", tags: ["PHP", "Laravel"] },
+            { title: "Web Project 11", img: "img/11.png", desc: "ระบบแชทเว็บไซต์", tags: ["Node.js", "Socket.io"] },
+            { title: "Web Project 12", img: "img/12.png", desc: "ระบบจัดการสต็อก", tags: ["Java", "Spring"] },
+            { title: "Web Project 13", img: "img/13.png", desc: "หน้าเว็บพยากรณ์อากาศ", tags: ["API", "JS"] },
+            { title: "Web Project 14", img: "img/14.png", desc: "หน้าเว็บวอลเล็ต", tags: ["React"] },
+            { title: "Web Project 22", img: "img/22.jpg", desc: "ระบบข่าวสาร", tags: ["PHP"] },
+            { title: "Web Project 23", img: "img/23.jpg", desc: "หน้าเว็บจัดการบัญชี", tags: ["PHP", "SQL"] },
+            
+            // App Section
+            { title: "App Project 1", img: "img/1.jpg", desc: "แอปอีคอมเมิร์ซ", tags: ["React", "Node"] },
+            { title: "App Project 15", img: "img/15.png", desc: "แอปร้านอาหารออนไลน์", tags: ["HTML", "JS"] },
+            { title: "App Project 16", img: "img/16.png", desc: "แอปร้านอาหารออนไลน์", tags: ["React Native","Html","Css"] },
+            { title: "App Project 17", img: "img/17.png", desc: "แอปร้านอาหารออนไลน์", tags: ["Flutter","Html","Css"] },
+            { title: "App Project 18", img: "img/18.png", desc: "แอปเข้าสู่ระบบ", tags: ["Dart","Html","Css"] },
+            { title: "App Project 19", img: "img/19.jpg", desc: "แอปท่องเที่ยว", tags: ["React Native","Html","Css"] },
+            { title: "App Project 20", img: "img/20.jpg", desc: "แอปท่องเที่ยว", tags: ["React Native","Html","Css"] },
+            { title: "App Project 21", img: "img/21.jpg", desc: "แอปท่องเที่ยว", tags: ["React Native","Html","Css"] }
+        ];
+
+        // Populate Initial Grids
+        initialProjects.forEach((p, index) => {
+            if (index < 15) {
+                const card = document.createElement('div');
+                card.className = 'project-card';
+                card.innerHTML = `<div class="project-image"><img src="${p.img}" alt="${p.title}"></div><div class="project-info"><h3 class="project-title">${p.title}</h3><p class="project-desc">${p.desc}</p><div class="project-tags">${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div></div>`;
+                webGrid.appendChild(card);
+            } else {
+                const card = document.createElement('div');
+                card.className = 'phone-card';
+                card.innerHTML = `<div class="project-image"><img src="${p.img}" alt="${p.title}"><div class="project-overlay"><h3 class="project-title" style="color:#ef4444;">${p.title}</h3><p class="project-desc">${p.desc}</p><div class="project-tags">${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div></div></div>`;
+                appGrid.appendChild(card);
+            }
+        });
+
+        // GENERATE 1 MOBILE FRONTEND DOCUMENT
+        for (let i = 1; i <= 1; i++) {
+            const card = document.createElement('div');
+            card.className = 'doc-card';
+            card.innerHTML = `
+                <div class="doc-icon"><i class="fas fa-file-word"></i></div>
+                <div class="doc-info">
+                    <div class="doc-name">Full_Mobile_Frontend_Projects.docx</div>
+                    <div class="doc-meta">Microsoft Word Document • 15.4 MB</div>
+                </div>
+            `;
+            mobileFrontendGrid.appendChild(card);
+        }
+
+        // GENERATE 1 BACKEND WEB DOCUMENT
+        for (let i = 1; i <= 1; i++) {
+            const card = document.createElement('a');
+            card.href = 'โปรเจ็คผลงาน.docx'; // เชื่อมไปยังไฟล์ของคุณ
+            card.className = 'doc-card';
+            card.target = '_blank';
+            card.innerHTML = `
+                <div class="doc-icon"><i class="fas fa-file-word"></i></div>
+                <div class="doc-info">
+                    <div class="doc-name">โปรเจ็คผลงาน.docx</div>
+                    <div class="doc-meta">Microsoft Word Document • คลิกเพื่อเปิดไฟล์ทันที</div>
+                </div>
+            `;
+            backendGrid.appendChild(card);
+        }
+    </script>
+</body>
+
+</html>

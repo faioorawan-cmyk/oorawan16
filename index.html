@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แฟ้มสะสมผลงาน | Portfolio</title>
+    <meta name="description" content="แฟ้มสะสมผลงาน (Portfolio) รวบรวมประวัติ ทักษะ และผลงานที่ผ่านมา">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-inner">
+                    <i class="fas fa-folder-open logo-icon"></i>
+                    <span class="logo-mech">MY</span><span class="logo-point">PORTFOLIO</span>
+                    <span class="shimmer"></span>
+                </div>
+                <span class="logo-sub">แฟ้มสะสมผลงาน</span>
+            </a>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link"><i class="fas fa-home"></i> <span
+                        data-i18n="nav-home">หน้าแรก</span></a>
+                <a href="#about" class="nav-link"><i class="fas fa-info-circle"></i> <span
+                        data-i18n="nav-about">เกี่ยวกับเรา</span></a>
+                <a href="#brands" class="nav-link"><i class="fas fa-code"></i> <span
+                        data-i18n="nav-brands">SKILLS</span></a>
+                <a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> <span
+                        data-i18n="nav-contact">ติดต่อเรา</span></a>
+
+                <div class="lang-switcher">
+                    <button class="lang-btn"><i class="fas fa-cog"></i></button>
+                    <div class="lang-dropdown">
+                        <a href="#" data-lang="th"><span class="lang-flag">🇹🇭</span> ไทย</a>
+                        <a href="#" data-lang="en"><span class="lang-flag">🇺🇸</span> English</a>
+                        <a href="#" data-lang="zh"><span class="lang-flag">🇨🇳</span> 中文</a>
+                    </div>
+                </div>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <div class="menu-bg-glow"></div>
+        <div class="close-btn"><i class="fas fa-times"></i></div>
+        <div class="mobile-links">
+            <a href="#home"><i class="fas fa-home"></i> <span data-i18n="nav-home">หน้าแรก</span></a>
+            <a href="portfolio.html"><i class="fas fa-briefcase"></i> <span
+                    data-i18n="nav-services">ตัวอย่างผลงาน</span></a>
+            <a href="#about"><i class="fas fa-info-circle"></i> <span data-i18n="nav-about">เกี่ยวกับเรา</span></a>
+            <a href="#brands"><i class="fas fa-code"></i> <span data-i18n="nav-brands">SKILLS</span></a>
+            <a href="#contact"><i class="fas fa-envelope"></i> <span data-i18n="nav-contact">ติดต่อเรา</span></a>
+        </div>
+    </div>
+
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title reveal-up">WELCOME TO MY<br><span class="highlight">PORTFOLIO</span></h1>
+            <p class="hero-subtitle reveal-up delay-1">ยินดีต้อนรับสู่พื้นที่รวมผลงาน ทักษะ
+                และประสบการณ์ในการพัฒนาเว็บไซต์ของฉัน</p>
+            <div class="hero-actions reveal-up delay-2">
+                <a href="portfolio.html" class="btn btn-primary"><span>ดูผลงานของฉัน</span> <i
+                        class="fas fa-arrow-right"></i></a>
+                <a href="โปรเจ็คผลงาน.docx" class="btn btn-outline"><span>ผลงานProject</span> <i
+                        class="fas fa-paper-plane"></i></a>
+            </div>
+
+            <div class="hero-promo reveal-up delay-3">
+                <!--   <div class="promo-badge"><i class="fas fa-star" style="margin-right: 5px;"></i>SPECIAL PROMO</div>-->
+                <div class="promo-header">
+                    <h3 class="promo-title">ภาษาที่ใช้ในการพัฒนา <span class="promo-highlight">และ</span></h3>
+                </div>
+                <div class="promo-body">
+                    <div class="promo-rate">
+                        <span class="promo-rate-number"></span>
+                        <span class="promo-rate-percent">Framwork </span>
+                        <span class="promo-rate-number" style="color: white; font-size: 2.2rem;"> &</span>
+                        <span class="promo-rate-percent"> Database</span>
+                    </div>
+                    <!-- <div class="promo-details">
+                        <span class="promo-duration">Database</span>
+                        <span class="promo-fee"><i class="fas fa-check-circle"></i> ฟรี! ค่าธรรมเนียม</span>
+                    </div> -->
+                </div>
+                <div class="promo-footer">
+                    <div class="promo-cards">
+                        <img src="img/antigravity.png" alt="Visa" class="card-logo">
+                        <img src="img/react.png" alt="Mastercard" class="card-logo">
+                        <img src="img/Node.png" alt="JCB" class="card-logo">
+                        <img src="img/vite.jpg" alt="KBank" class="card-logo">
+                        <img src="img/bootstrap.png" alt="SCB" class="card-logo">
+                        <img src="img/tailwind.png" alt="Krungsri" class="card-logo">
+                        <img src="img/mysql.png" alt="TTB" class="card-logo">
+                        <img src="img/mogodb.webp" alt="KTC" class="card-logo">
+                        <img src="img/appserv.jpg" alt="First Choice" class="card-logo">
+                        <img src="img/postman.webp" alt="The 1" class="card-logo">
+                        <img src="img/vscode.jpg" alt="Lotus" class="card-logo">
+                        <img src="img/Cursor.webp" alt="Lotus" class="card-logo">
+
+                    </div>
+                    <div class="promo-date">
+                        <i class="fas fa-calendar-alt"></i> ตั้งแต่วันนี้ - 30 เมษายน 2569
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Tech Icons -->
+        <div class="hero-floating-icons">
+            <img src="img/html.png" class="floating-icon" style="--i:1; --top: 10%; --left: 55%;" alt="HTML">
+            <img src="img/php.png" class="floating-icon" style="--i:2; --top: 25%; --left: 85%;" alt="PHP">
+            <img src="img/java.jpg" class="floating-icon" style="--i:3; --top: 45%; --left: 50%;" alt="Java">
+            <img src="img/css.png" class="floating-icon" style="--i:4; --top: 65%; --left: 80%;" alt="CSS">
+            <img src="img/c++.png" class="floating-icon" style="--i:5; --top: 85%; --left: 55%;" alt="C++">
+            <img src="img/dart.png" class="floating-icon" style="--i:6; --top: 5%; --left: 75%;" alt="Dart">
+            <img src="img/vscode.jpg" class="floating-icon" style="--i:7; --top: 15%; --left: 90%;" alt="VSCode">
+            <img src="img/Cursor.webp" class="floating-icon" style="--i:8; --top: 75%; --left: 65%;" alt="Cursor">
+            <img src="img/bootstrap.png" class="floating-icon" style="--i:9; --top: 35%; --left: 95%;" alt="Bootstrap">
+            <img src="img/vite.jpg" class="floating-icon" style="--i:10; --top: 55%; --left: 92%;" alt="Vite">
+            <img src="img/Node.png" class="floating-icon" style="--i:11; --top: 5%; --left: 50%;" alt="Node">
+            <img src="img/antigravity.png" class="floating-icon" style="--i:12; --top: 20%; --left: 65%;"
+                alt="Antigravity">
+            <img src="img/tailwind.png" class="floating-icon" style="--i:13; --top: 40%; --left: 82%;" alt="Tailwind">
+            <img src="img/mogodb.webp" class="floating-icon" style="--i:14; --top: 60%; --left: 58%;" alt="MongoDB">
+            <img src="img/mysql.png" class="floating-icon" style="--i:15; --top: 80%; --left: 88%;" alt="MySQL">
+            <img src="img/appserv.jpg" class="floating-icon" style="--i:16; --top: 90%; --left: 72%;" alt="AppServ">
+            <img src="img/postman.webp" class="floating-icon" style="--i:17; --top: 30%; --left: 52%;" alt="Postman">
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKills Section -->
+    <section id="brands" class="brands-section">
+        <div class="container">
+            <p class="section-label text-center">SKILLS</p>
+            <div class="brands-marquee">
+                <div class="marquee-content">
+                    <!-- Tech skills icons -->
+                    <div class="brand-item skill-html"><i class="fab fa-html5"></i> <span>HTML</span></div>
+                    <div class="brand-item skill-php"><i class="fab fa-php"></i> <span>PHP</span></div>
+                    <div class="brand-item skill-js"><i class="fab fa-js"></i> <span>Javascript</span></div>
+                    <div class="brand-item skill-css"><i class="fab fa-css3-alt"></i> <span>CSS</span></div>
+                    <div class="brand-item skill-cpp"><i class="fas fa-code"></i> <span>C++</span></div>
+                    <div class="brand-item skill-python"><i class="fab fa-python"></i> <span>Python</span></div>
+                    <div class="brand-item skill-dart"><i class="fas fa-mobile-alt"></i> <span>Dart(Flutter)</span>
+                    </div>
+                </div>
+                <div class="marquee-content" aria-hidden="true">
+                    <!-- Duplicate for infinite scroll -->
+                    <div class="brand-item skill-html"><i class="fab fa-html5"></i> <span>HTML</span></div>
+                    <div class="brand-item skill-php"><i class="fab fa-php"></i> <span>PHP</span></div>
+                    <div class="brand-item skill-js"><i class="fab fa-js"></i> <span>Javascript</span></div>
+                    <div class="brand-item skill-css"><i class="fab fa-css3-alt"></i> <span>CSS</span></div>
+                    <div class="brand-item skill-cpp"><i class="fas fa-code"></i> <span>C++</span></div>
+                    <div class="brand-item skill-python"><i class="fab fa-python"></i> <span>Python</span></div>
+                    <div class="brand-item skill-dart"><i class="fas fa-mobile-alt"></i> <span>Dart(Flutter)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title reveal-up" data-i18n="services-title">ตัวอย่าง <span
+                        class="highlight">ผลงาน</span></h2>
+                <p class="section-desc reveal-up delay-1" data-i18n="services-desc">
+                    รวบรวมโปรเจกต์และการพัฒนาเว็บไซต์ที่ผ่านมาของฉัน</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card service-web reveal-up">
+                    <div class="service-icon wiggle-icon"><i class="fas fa-code"></i></div>
+                    <h3 class="service-title" data-i18n="service-1-title">Web Development</h3>
+                    <p class="service-desc" data-i18n="service-1-desc">พัฒนาเว็บไซต์ด้วย HTML, CSS, Javascript และ Framework สมัยใหม่</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card service-mobile reveal-up delay-1">
+                    <div class="service-icon wiggle-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3 class="service-title" data-i18n="service-2-title">Mobile Application</h3>
+                    <p class="service-desc" data-i18n="service-2-desc">พัฒนาโมบายแอปพลิเคชันด้วย Flutter และเทคโนโลยีประสิทธิภาพสูง</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card service-ux reveal-up delay-2">
+                    <div class="service-icon wiggle-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3 class="service-title" data-i18n="service-3-title">UI/UX Design</h3>
+                    <p class="service-desc" data-i18n="service-3-desc">ออกแบบส่วนต่อประสานผู้ใช้ที่สวยงามและใช้งานง่าย</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card service-db reveal-up">
+                    <div class="service-icon wiggle-icon"><i class="fas fa-database"></i></div>
+                    <h3 class="service-title" data-i18n="service-4-title">Backend & Database</h3>
+                    <p class="service-desc" data-i18n="service-4-desc">ออกแบบและจัดการฐานข้อมูล Node.js, PHP, MySQL, MongoDB</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card service-eng reveal-up delay-1">
+                    <div class="service-icon wiggle-icon"><i class="fas fa-microchip"></i></div>
+                    <h3 class="service-title" data-i18n="service-5-title">Software Engineering</h3>
+                    <p class="service-desc" data-i18n="service-5-desc">ประยุกต์ใช้หลักการวิศวกรรมในการพัฒนาซอฟต์แวร์ที่มีคุณภาพ</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card service-ac reveal-up delay-2">
+                    <div class="service-icon"><i class="fas fa-snowflake"></i></div>
+                    <h3 class="service-title" data-i18n="service-6-title">Air Conditioning</h3>
+                    <p class="service-desc" data-i18n="service-6-desc">ซ่อมแอร์รถยุโรป เปลี่ยนตู้แอร์
+                        ล้างแอร์แบบไม่ถอดตู้ เติมน้ำยาแอร์มาตรฐาน R134a และ R1234yf</p>
+                    <!-- <a href="#" class="service-link">รายละเอียด <i class="fas fa-arrow-right"></i></a>-->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container container-flex">
+            <div class="about-image reveal-left">
+                <div class="img-wrapper">
+                    <img src="img/VC.jpg" alt="European Car Mechanic"
+                        style="width: 120%; height: auto; object-fit: cover; display: block;">
+
+                </div>
+            </div>
+
+            <div class="about-content reveal-right">
+                <p class="section-label" data-i18n="about-label">แฟ้มสะสมผลงาน (Portfolio)</p>
+                <h2 class="section-title" data-i18n="about-title">นางสาวอรวรรณ เอี่ยมทราย
+                    <span class="highlight">Computer Engineering & IT</span>
+                </h2>
+                <p class="about-text" data-i18n="about-text-1">นิสิตคณะวิศวกรรมศาสตร์และเทคโนโลยี สาขาวิศวกรรมคอมพิวเตอร์และสารสนเทศ ผู้มีความเชี่ยวชาญในการพัฒนาซอฟต์แวร์ทั้ง Web และ Mobile Application ด้วยทักษะที่หลากหลายตั้งแต่ Frontend จนถึง Backend</p>
+                <p class="about-text" data-i18n="about-text-2">มีความมุ่งมั่นที่จะพัฒนาตนเองอยู่เสมอ พร้อมเรียนรู้เทคโนโลยีใหม่ๆ และมีความรับผิดชอบต่องานที่ได้รับมอบหมาย เพื่อก้าวสู่การเป็น Full Stack Developer มืออาชีพ</p>
+
+                <ul class="features-list">
+                    <li>
+                        <div class="feature-icon"><i class="fas fa-check"></i></div>
+                        <span data-i18n="feature-1">มีความรับผิดชอบและตรงต่อเวลา</span>
+                    </li>
+                    <li>
+                        <div class="feature-icon"><i class="fas fa-check"></i></div>
+                        <span data-i18n="feature-2">มีวินัยในการทำงาน</span>
+                    </li>
+                    <li>
+                        <div class="feature-icon"><i class="fas fa-check"></i></div>
+                        <span data-i18n="feature-3">พร้อมเรียนรู้สิ่งใหม่ๆ ตลอดเวลา</span>
+                    </li>
+                    <li>
+                        <div class="feature-icon"><i class="fas fa-check"></i></div>
+                        <span data-i18n="feature-4">มุ่งเน้นการพัฒนาตนเองอย่างต่อเนื่อง</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="section-header text-center" style="margin-bottom: 40px;">
+            <p class="section-label" data-i18n="gallery-label">OUR WORK</p>
+            <h2 class="section-title reveal-up" data-i18n="gallery-title">ตัวอย่างผลงาน<span
+                    class="highlight">ของเรา</span></h2>
+        </div>
+        <div class="gallery-marquee">
+            <div class="gallery-content">
+                <div class="gallery-item"><img src="img/1.jpg" alt="Work 1"></div>
+                <div class="gallery-item"><img src="img/2.png" alt="Work 2"></div>
+                <div class="gallery-item"><img src="img/3.png" alt="Work 3"></div>
+                <div class="gallery-item"><img src="img/4.png" alt="Work 4"></div>
+                <div class="gallery-item"><img src="img/5.png" alt="Work 5"></div>
+                <div class="gallery-item"><img src="img/6.png" alt="Work 6"></div>
+                <div class="gallery-item"><img src="img/7.png" alt="Work 7"></div>
+                <div class="gallery-item"><img src="img/8.png" alt="Work 8"></div>
+            </div>
+            <div class="gallery-content" aria-hidden="true">
+                <div class="gallery-item"><img src="img/9.png" alt="Work 1"></div>
+                <div class="gallery-item"><img src="img/10.png" alt="Work 2"></div>
+                <div class="gallery-item"><img src="img/11.png" alt="Work 3"></div>
+                <div class="gallery-item"><img src="img/12.png" alt="Work 4"></div>
+                <div class="gallery-item"><img src="img/13.png" alt="Work 5"></div>
+                <div class="gallery-item"><img src="img/14.png" alt="Work 6"></div>
+                <div class="gallery-item"><img src="img/15.png" alt="Work 7"></div>
+                <div class="gallery-item"><img src="img/16.png" alt="Work 8"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title reveal-up" data-i18n="process-title">MY <span
+                        class="highlight">PROCESS</span></h2>
+                <p class="section-desc reveal-up delay-1" data-i18n="process-desc">
+                    ขั้นตอนการทำงานที่เป็นระบบและได้มาตรฐาน</p>
+            </div>
+
+            <div class="process-steps">
+                <div class="step reveal-up">
+                    <div class="step-num">01</div>
+                    <div class="step-icon wiggle-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3 class="step-title" data-i18n="step-1-title">วิเคราะห์ความต้องการ</h3>
+                    <p class="step-desc" data-i18n="step-1-desc">พูดคุยรายละเอียดและวิเคราะห์ความต้องการของโปรเจกต์</p>
+                </div>
+
+                <div class="step reveal-up delay-1">
+                    <div class="step-num">02</div>
+                    <div class="step-icon wiggle-icon"><i class="fas fa-pencil-ruler"></i></div>
+                    <h3 class="step-title" data-i18n="step-2-title">ออกแบบ</h3>
+                    <p class="step-desc" data-i18n="step-2-desc">
+                        วางแผนและออกแบบโครงสร้างและหน้าตาของระบบ</p>
+                </div>
+
+                <div class="step reveal-up delay-2">
+                    <div class="step-num">03</div>
+                    <div class="step-icon wiggle-icon"><i class="fas fa-code"></i></div>
+                    <h3 class="step-title" data-i18n="step-3-title">พัฒนา</h3>
+                    <p class="step-desc" data-i18n="step-3-desc">
+                        ดำเนินการเขียนโปรแกรมตามแผนที่วางไว้</p>
+                </div>
+
+                <div class="step reveal-up delay-3">
+                    <div class="step-num">04</div>
+                    <div class="step-icon wiggle-icon"><i class="fas fa-rocket"></i></div>
+                    <h3 class="step-title" data-i18n="step-4-title">ส่งมอบ</h3>
+                    <p class="step-desc" data-i18n="step-4-desc">ทดสอบและส่งมอบผลงานที่มีคุณภาพเพื่อความพึงพอใจสูงสุด</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info reveal-left">
+                    <div class="contact-header">
+                        <h2 class="section-title" data-i18n="contact-title">GET IN <span class="highlight">TOUCH</span>
+                        </h2>
+                        <p class="contact-desc" data-i18n="contact-desc">ต้องการสอบถามข้อมูลเพิ่มเติม
+                            ติดต่อได้ตามช่องทางด้านล่าง</p>
+                    </div>
+
+                    <div class="contact-layout">
+                        <div class="contact-details">
+                            <div class="info-items">
+                                <div class="info-item">
+                                    <div class="icon icon-location"><i class="fas fa-map-marker-alt"></i></div>
+                                    <div class="details">
+                                        <h4 data-i18n="contact-location-title">ที่อยู่ปัจจุบัน</h4>
+                                        <p data-i18n="contact-location-desc">ลาดพร้าว 107 แยก 7 <br>เขตบางกะปิ
+                                            กรุงเทพฯ</p>
+                                    </div>
+                                </div>
+
+                                <div class="info-item">
+                                    <div class="icon icon-phone"><i class="fas fa-phone-alt"></i></div>
+                                    <div class="details">
+                                        <h4 data-i18n="contact-phone-title">เบอร์โทรศัพท์</h4>
+                                        <p><a href="tel:+6621234567">061-187-0081</a><br><a href="tel:+66891234567"></a>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="info-item">
+                                    <div class="icon icon-clock"><i class="fas fa-clock"></i></div>
+                                    <div class="details">
+                                        <h4 data-i18n="contact-clock-title">เวลาติดต่อสอบถาม</h4>
+                                        <p data-i18n="contact-clock-desc">สอบถามได้ตลอด 24 ชม.<br>ทุกวัน</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="social-links">
+                                <a href="https://www.facebook.com/share/1Cdt85f8k1/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"
+                                    class="social-link fb"><i class="fab fa-facebook-f"></i></a>
+                                <a href="https://line.me/ti/p/_9yLm90NI1" class="social-link line"><i
+                                        class="fab fa-line"></i></a>
+                                <a href="https://www.instagram.com/orwasfai_16?igsh=MTlzOXg0YW4za2g0cA%3D%3D&utm_source=qr"
+                                    class="social-link ig"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.tiktok.com/@orwas11" class="social-link tt"><i
+                                        class="fab fa-tiktok"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="contact-map reveal-right">
+                            <!-- Google Maps Iframe -->
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3873.9634900404415!2d100.6978411!3d13.8208756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x311d6363073fffeb%3A0xc39f82d1c991a029!2sRamintra%20115%20Soi%205!5e0!3m2!1sen!2sth!4v1741785500000!5m2!1sen!2sth"
+                                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <div class="map-overlay">
+                                <a href="https://maps.app.goo.gl/of9kDHFV9Pp3osbT7?g_st=il" target="_blank"
+                                    class="btn-map">
+                                    <i class="fas fa-directions"></i> <span data-i18n="btn-google-maps">นำทางด้วย Google
+                                        Maps</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <!-- <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-mech">MECH</span><span class="logo-point">POINT</span>
+                    </a>
+                    <p class="footer-desc">อู่ซ่อมรถยุโรปที่ให้ความสำคัญกับคุณภาพ ความแม่นยำ และความพึงพอใจของลูกค้าเป็นอันดับหนึ่ง</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>ลิงก์ด่วน</h4>
+                    <ul>
+                        <li><a href="#home">หน้าแรก</a></li>
+                        <li><a href="#about">เกี่ยวกับเรา</a></li>
+                        <li><a href="#services">บริการของเรา</a></li>
+                        <li><a href="#contact">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>บริการหลัก</h4>
+                    <ul>
+                        <li><a href="#">เปลี่ยนถ่ายของเหลว</a></li>
+                        <li><a href="#">วิเคราะห์ระบบคอมพิวเตอร์</a></li>
+                        <li><a href="#">ซ่อมเครื่องยนต์/เกียร์</a></li>
+                        <li><a href="#">ระบบช่วงล่าง/เบรก</a></li>
+                    </ul>
+                </div>-->
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mechpoint Euro Service. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-container" id="fabContainer">
+        <div class="fab-options">
+            <a href="https://www.facebook.com/share/1Cdt85f8k1/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="fab-link fb" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://line.me/ti/p/_9yLm90NI1" target="_blank" class="fab-link line" title="Line"><i class="fab fa-line"></i></a>
+            <a href="https://www.instagram.com/orwasfai_16?igsh=MTlzOXg0YW4za2g0cA%3D%3D&utm_source=qr" target="_blank" class="fab-link ig" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@orwas11" target="_blank" class="fab-link tt" title="TikTok"><i class="fab fa-tiktok"></i></a>
+            <div class="fab-phone-wrapper">
+                <div class="fab-phone-list" id="fabPhoneList">
+                    <a href="tel:061-187-0081">061-187-0081</a>
+
+                </div>
+                <button class="fab-link phone" id="fabPhoneTrigger" title="Call Us"><i
+                        class="fas fa-phone-alt"></i></button>
+            </div>
+        </div>
+        <button class="fab-trigger" id="fabTrigger">
+            <i class="fas fa-robot"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
